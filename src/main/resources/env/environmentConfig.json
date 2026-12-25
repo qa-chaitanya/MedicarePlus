@@ -1,0 +1,33 @@
+{
+  "defaultEnv" : "QA",
+
+  "environment" : {
+    "QA" : {
+      "browserName" : "Chrome",
+      "baseUrl" : "https://medicareplus.trytestme.online/",
+      "username" : "QA",
+      "password" : "QA@123"
+    },
+
+    "Stage" : {
+      "browserName" : "Chrome",
+      "baseUrl" : "https://medicareplus.trytestme.online/",
+      "username" : "Stage",
+      "password" : "Stage@123"
+    },
+
+    "Dev" : {
+      "browserName" : "Chrome",
+      "baseUrl" : "https://medicareplus.trytestme.online/",
+      "username" : "Dev",
+      "password" : "Dev@123"
+    },
+
+    "Prod" : {
+      "browserName" : "Chrome",
+      "baseUrl" : "https://medicareplus.trytestme.online/",
+      "username" : "Prod",
+      "password" : "Prod@123"
+    }
+  }
+}
